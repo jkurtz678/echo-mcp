@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "WebFetch(domain:www.theecho.com)",
+      "Bash(curl:*)",
+      "Bash(sed:*)",
+      "Bash(python3:*)",
+      "Bash(uv run:*)",
+      "WebFetch(domain:zebuloncafe.com)",
+      "WebFetch(domain:zebulon.la)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
